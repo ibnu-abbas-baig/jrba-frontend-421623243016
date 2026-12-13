@@ -1,80 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Thendral Organics – Shop</title>
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Thendral Organics – Shop</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-  <!-- AI-assisted (Gemini), checked by me: Semantic page structure with required IDs -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#home" class="brand">Thendral Organics</a>
-      <nav aria-label="Main navigation">
-        <ul class="nav-links">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#products">Products</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-      <p class="cart-summary">
-        Cart: <span id="cart-count">0</span> items | <span id="cart-total">₹0.00</span>
-      </p>
-    </div>
-  </header>
-
-  <main>
-    <section id="home" class="hero">
-      <div class="container">
-        <h1>Thendral Organics</h1>
-        <p class="tagline">Fresh millets and cold-pressed oils from local farms in Coimbatore.</p>
-        <a href="#products" class="btn-primary">Shop now</a>
-      </div>
-    </section>
-
-    <section id="products" class="products-section">
-      <div class="container">
-        <h2>Our Products</h2>
-
-        <div class="controls">
-          <div class="search-box">
-            <label for="search-input">Search products</label>
-            <input type="search" id="search-input" placeholder="Search millets, oils, spices...">
-          </div>
-
-          <div id="filter-buttons" class="filter-buttons" role="group" aria-label="Filter by category">
-            <button type="button" class="filter-btn active" data-category="All" aria-pressed="true">All</button>
-            <button type="button" class="filter-btn" data-category="Millets" aria-pressed="false">Millets</button>
-            <button type="button" class="filter-btn" data-category="Oils" aria-pressed="false">Oils</button>
-            <button type="button" class="filter-btn" data-category="Spices" aria-pressed="false">Spices</button>
-            <button type="button" class="filter-btn" data-category="Snacks" aria-pressed="false">Snacks</button>
-          </div>
+    <!-- AI-assisted (Gemini), checked by me: Semantic page structure with required IDs -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#home" class="brand">Thendral Organics</a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <p class="cart-summary">
+                Cart: <span id="cart-count">0</span> items | <span id="cart-total">₹0.00</span>
+            </p>
         </div>
+    </header>
 
-        <p id="result-count" aria-live="polite">Showing 1 of 1 products</p>
-        <p id="status"></p>
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h1>Thendral Organics</h1>
+                <p class="tagline">Fresh millets and cold-pressed oils from local farms in Coimbatore.</p>
+                <a href="#products" class="btn-primary">Shop now</a>
+            </div>
+        </section>
 
-        <div id="product-grid">
+        <section id="products" class="products-section">
+            <div class="container">
+                <h2>Our Products</h2>
+
+                <div class="controls">
+                    <div class="search-box">
+                        <label for="search-input">Search products</label>
+                        <input type="search" id="search-input" placeholder="Search millets, oils, spices...">
+                    </div>
+
+                    <div id="filter-buttons" class="filter-buttons" role="group" aria-label="Filter by category">
+                        <button type="button" class="filter-btn active" data-category="All"
+                            aria-pressed="true">All</button>
+                        <button type="button" class="filter-btn" data-category="Millets"
+                            aria-pressed="false">Millets</button>
+                        <button type="button" class="filter-btn" data-category="Oils" aria-pressed="false">Oils</button>
+                        <button type="button" class="filter-btn" data-category="Spices"
+                            aria-pressed="false">Spices</button>
+                        <button type="button" class="filter-btn" data-category="Snacks"
+                            aria-pressed="false">Snacks</button>
+                    </div>
+                </div>
+
+                <p id="result-count" aria-live="polite">Showing 1 of 1 products</p>
+                <p id="status"></p>
+
+                <div id="product-grid">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2>About Thendral Organics</h2>
+                <p>We bring farm-fresh millets, cold-pressed oils, pure spices and healthy snacks straight from
+                    Coimbatore farmers to your home.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="site-footer">
+        <div class="container">
+            <p>12, Gandhipuram, Coimbatore – 641012 | WhatsApp: 98765 43210</p>
+            <p>&copy; 2026 Thendral Organics</p>
         </div>
-      </div>
-    </section>
-
-    <section id="about" class="about-section">
-      <div class="container">
-        <h2>About Thendral Organics</h2>
-        <p>We bring farm-fresh millets, cold-pressed oils, pure spices and healthy snacks straight from Coimbatore farmers to your home.</p>
-      </div>
-    </section>
-  </main>
-
-  <footer id="contact" class="site-footer">
-    <div class="container">
-      <p>12, Gandhipuram, Coimbatore – 641012 | WhatsApp: 98765 43210</p>
-      <p>&copy; 2026 Thendral Organics</p>
-    </div>
-  </footer>
-   <script src="js/app.js"></script>
+    </footer>
+    <script src="js/cart.js"></script>
+    <script src="js/app.js"></script>
 </body>
+
 </html>
