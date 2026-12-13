@@ -295,3 +295,8 @@ img {
 .site-footer p {
   margin: 0.25rem 0;
 }
+
+.site-header :focus-visible {
+  outline: 3px solid var(--white);
+  outline-offset: 2px;
+}
